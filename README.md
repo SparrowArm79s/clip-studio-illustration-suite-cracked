@@ -2,6 +2,7 @@
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=40&pause=1000&color=F59E0B&center=true&vCenter=true&width=1100&height=130&lines=CLIP+STUDIO+PAINT+EX+2026;PROFESSIONAL+DIGITAL+ART+SOFTWARE;DRAW+%7C+ILLUSTRATE+%7C+ANIMATE" alt="Clip Studio Paint EX 2026" />
+<img width="2560" height="1280" alt="image" src="https://github.com/user-attachments/assets/50e94d74-9b25-4ce8-a1a6-673f2748e05c" />
 
 <br/>
 
